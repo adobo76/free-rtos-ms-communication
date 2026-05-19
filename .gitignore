@@ -1,0 +1,14 @@
+# Build outputs
+build/
+*.o
+*.a
+
+# Python / pytest
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE / editor scratch
+.vscode/
+.idea/
+*.swp
